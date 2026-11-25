@@ -241,8 +241,8 @@ unmatched "three" can pull the next sentence's start ~0.4 s early. Add Roman-num
 - [ ] Decision written in `tasks/spike-log.md`; NO-GO → choose the Mac fallback or chapter-level follow mode with the owner
 
 ## Later phases (detailed after each module spec is approved)
-- [ ] Phase 2: `SPEC-abs-client.md`, `SPEC-ebook-source.md`, `SPEC-library.md` → build (parallel sessions possible)
-- [ ] Phase 3: `SPEC-app-shell.md`, `SPEC-player.md` → first real build (checkpoint D)
+- [ ] Phase 2: `abs-client` ✅ built and tested (182 tests); `SPEC-ebook-source.md` drafted 2026-11-25, awaiting approval; `SPEC-library.md` not started
+- [x] Phase 3: app-shell + player built; Checkpoint D passed on the phone 2026-11-25 (`tasks/app-log.md`)
 - [ ] Phase 4: `SPEC-epub-reader.md`
 - [ ] Phase 5: `SPEC-read-along.md` (checkpoint E)
 - [ ] Phase 6: `SPEC-recap.md`

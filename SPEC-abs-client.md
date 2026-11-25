@@ -1,6 +1,7 @@
 # Spec: abs-client — Swift client for the Audiobookshelf API
 
-> Status: **DRAFT** (2026-11-24), not yet approved. Implements the `abs-client` row of SPEC.md's capability map.
+> Status: **BUILT** (2026-11-25); the table below is the first slice, since extended with cover search/set, `/api/me`
+> progress and audio requests (see `ios/EarmarkKit/Sources/ABSClient`). Originally drafted 2026-11-24. Implements the `abs-client` row of SPEC.md's capability map.
 > Server: Audiobookshelf 2.37.2 on the owner's Mac over the tailnet. Endpoint shapes below are from memory of the
 > public API and **must be verified against the real server** (recordings in `docs/abs-api.md`) before coding.
 
